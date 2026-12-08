@@ -1025,31 +1025,32 @@
       "description": {
         "Package": "gmed",
         "Title": "What the Package Does (One Line, Title Case)",
-        "Version": "0.0.6",
+        "Version": "0.0.9",
         "Authors@R": "\n    person(\"First\", \"Last\", , \"first.last@example.com\", role = c(\"aut\", \"cre\"))",
         "Description": "What the package does (one paragraph).",
         "License": "MIT + file LICENSE",
         "Encoding": "UTF-8",
         "Roxygen": "list(markdown = TRUE)",
-        "Suggests": "knitr,\nrmarkdown,\ntestthat (>= 3.0.0)",
+        "Suggests": "knitr, rmarkdown, testthat (>= 3.0.0)",
         "Config/testthat/edition": "3",
         "Imports": "dplyr, httr, curl, readr, jsonlite, DT, reactable, htmltools,\nplotly, rlang, config, lubridate, tidyr, shinyjs, shiny, bslib,\ndata.table, tibble, purrr, roundsui, iteviz",
+        "Remotes": "fbuckhold3/roundsui, fbuckhold3/im-ite-analyzer/r/iteviz",
         "Config/roxygen2/version": "8.0.0",
-        "Author": "First Last [aut, cre]",
-        "Maintainer": "First Last <first.last@example.com>",
-        "Built": "R 4.6.0; ; 2026-11-19 13:37:42 UTC; unix",
         "RemoteType": "github",
-        "Remotes": "fbuckhold3/roundsui,\nfbuckhold3/im-ite-analyzer/r/iteviz",
         "RemoteHost": "api.github.com",
-        "RemoteUsername": "fbuckhold3",
         "RemoteRepo": "gmed",
-        "RemoteRef": "ca82a15eec66b4a5bab8bc13cac1ce5b251afa40",
-        "RemoteSha": "ca82a15eec66b4a5bab8bc13cac1ce5b251afa40",
-        "GithubHost": "api.github.com",
+        "RemoteUsername": "fbuckhold3",
+        "RemoteRef": "f74c0d9d98879f602ae2b1849ee720957b81b49a",
+        "RemoteSha": "f74c0d9d98879f602ae2b1849ee720957b81b49a",
         "GithubRepo": "gmed",
         "GithubUsername": "fbuckhold3",
-        "GithubRef": "ca82a15eec66b4a5bab8bc13cac1ce5b251afa40",
-        "GithubSHA1": "ca82a15eec66b4a5bab8bc13cac1ce5b251afa40"
+        "GithubRef": "f74c0d9d98879f602ae2b1849ee720957b81b49a",
+        "GithubSHA1": "f74c0d9d98879f602ae2b1849ee720957b81b49a",
+        "NeedsCompilation": "no",
+        "Packaged": "2026-12-08 14:53:33 UTC; home_base",
+        "Author": "First Last [aut, cre]",
+        "Maintainer": "First Last <first.last@example.com>",
+        "Built": "R 4.6.0; ; 2026-12-08 14:53:33 UTC; unix"
       }
     },
     "gtable": {
@@ -2870,7 +2871,7 @@
       "checksum": "106908cdb1f5c1e67157e7c609c44b64"
     },
     "renv.lock": {
-      "checksum": "9205f8751a225df87cbed491b9d7de67"
+      "checksum": "680f3d1f2b72b1e1b37a5b8596baa924"
     }
   },
   "users": null
